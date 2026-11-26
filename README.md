@@ -1,16 +1,16 @@
-## Hi there 👋
+## Olá, eu sou Júlio César
 
-<!--
-**Julio3209/Julio3209** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudante de Informática buscando alavancar minha carreira, estou no GitHub para publicar meus projetos(Profissionais, educacionais e feitos pela diversão que é o aprendizado) e entender um pouco melhor sobre o Sistema de Controle de Versão Distrinuída Git.
 
-Here are some ideas to get you started:
+## 🔧 O que eu faço
+- Curso Ensino Técnico em Informática com Ensino médio integrado;
+- Estagiário de Informática;
+- Suporte de TI, Infra de redes e Análise de dados;
+- Automação de planilhas com **Office Scripts (TypeScript)**;
+- Desenvolvimento web (HTML, CSS, JavaScript).
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tecnologias
+TypeScript · HTML5 · CSS3 · PfSense · Zabbix & Grafana · Eset Protect · Pacote Office 365 · JavaScript · Excel · Firebase · Git
+
+## 📫 Contato
+LinkedIn www.linkedin.com/in/juliocesargs3
