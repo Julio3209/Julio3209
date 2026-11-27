@@ -7,7 +7,7 @@ Estudante de Informática buscando alavancar minha carreira, estou no GitHub par
 - Estagiário de Informática;
 - Suporte de TI, Infra de redes e Análise de dados;
 - Automação de planilhas com **Office Scripts (TypeScript)**;
-- Desenvolvimento web (HTML, CSS, JavaScript).
+- Desenvolvimento web (HTML5, CSS3, JavaScript).
 
 ## 🛠️ Tecnologias
 TypeScript · HTML5 · CSS3 · PfSense · Zabbix & Grafana · Eset Protect · Pacote Office 365 · JavaScript · Excel · Firebase · Git
